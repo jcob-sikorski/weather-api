@@ -1,0 +1,8 @@
+/Users/jacob/Documents/Codex/2026-07-05/create-a-simple-spring-boot-api/src/main/java/com/example/weatherapi/WeatherApiApplication.java
+/Users/jacob/Documents/Codex/2026-07-05/create-a-simple-spring-boot-api/src/main/java/com/example/weatherapi/weather/CurrentWeatherResponse.java
+/Users/jacob/Documents/Codex/2026-07-05/create-a-simple-spring-boot-api/src/main/java/com/example/weatherapi/weather/WeatherApiProperties.java
+/Users/jacob/Documents/Codex/2026-07-05/create-a-simple-spring-boot-api/src/main/java/com/example/weatherapi/weather/WeatherCondition.java
+/Users/jacob/Documents/Codex/2026-07-05/create-a-simple-spring-boot-api/src/main/java/com/example/weatherapi/weather/WeatherConfig.java
+/Users/jacob/Documents/Codex/2026-07-05/create-a-simple-spring-boot-api/src/main/java/com/example/weatherapi/weather/WeatherController.java
+/Users/jacob/Documents/Codex/2026-07-05/create-a-simple-spring-boot-api/src/main/java/com/example/weatherapi/weather/WeatherNotFoundException.java
+/Users/jacob/Documents/Codex/2026-07-05/create-a-simple-spring-boot-api/src/main/java/com/example/weatherapi/weather/WeatherService.java

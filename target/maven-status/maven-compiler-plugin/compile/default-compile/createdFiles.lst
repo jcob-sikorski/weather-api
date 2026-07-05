@@ -1,0 +1,12 @@
+com/example/weatherapi/weather/WeatherCondition.class
+com/example/weatherapi/weather/WeatherService$Location.class
+com/example/weatherapi/weather/WeatherService$CurrentWeather.class
+com/example/weatherapi/weather/WeatherService$ForecastResponse.class
+com/example/weatherapi/weather/WeatherConfig.class
+com/example/weatherapi/weather/WeatherApiProperties.class
+com/example/weatherapi/weather/WeatherController.class
+com/example/weatherapi/weather/WeatherService.class
+com/example/weatherapi/weather/CurrentWeatherResponse.class
+com/example/weatherapi/weather/WeatherNotFoundException.class
+com/example/weatherapi/WeatherApiApplication.class
+com/example/weatherapi/weather/WeatherService$GeocodingResponse.class
